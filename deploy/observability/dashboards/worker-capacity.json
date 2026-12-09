@@ -1,0 +1,10 @@
+{
+  "title": "Worker Capacity",
+  "tags": ["trademind", "p7", "worker"],
+  "panels": [
+    { "title": "Queue Age", "type": "timeseries" },
+    { "title": "Inflight Tasks", "type": "timeseries" },
+    { "title": "Worker Throughput", "type": "timeseries" },
+    { "title": "Retry / Lease Lost Ratio", "type": "timeseries" }
+  ]
+}

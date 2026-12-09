@@ -1,0 +1,69 @@
+package notify
+
+import (
+	"time"
+)
+
+// AlertNotificationPayload is sent to external channels (no secrets, trimmed text).
+type AlertNotificationPayload struct {
+	AlertID           string `json:"alertId"`
+	Severity          string `json:"severity"`
+	FailureCategory   string `json:"failureCategory"`
+	Title             string `json:"title"`
+	Message           string `json:"message"`
+	SuggestedAction   string `json:"suggestedAction"`
+	TaskType          string `json:"taskType"`
+	SourceID          string `json:"sourceId"`
+	DetailURL         string `json:"detailUrl"`
+	OccurredAtRFC3339 string `json:"occurredAt"`
+}
+
+// AlertNotificationResult is a trimmed audit record (no full gateway bodies).
+type AlertNotificationResult struct {
+	Channel           string         `json:"channel"`
+	Status            string         `json:"status"` // success, failed, skipped
+	ExternalMessageID string         `json:"externalMessageId,omitempty"`
+	ErrorMessage      string         `json:"errorMessage,omitempty"`
+	RawSummary        map[string]any `json:"rawSummary,omitempty"`
+	Target            string         `json:"target,omitempty"`
+}
+
+// MailDeps is decrypted mail + alert_notify mail_* fields.
+type MailDeps struct {
+	SMTPHost     string
+	SMTPPort     int
+	SMTPUser     string
+	SMTPPassword string
+	FromName     string
+	From         string
+	UseTLS       bool
+	UseSSL       bool
+
+	MailTo            string // comma-separated
+	MailCC            string
+	MailSubjectPrefix string
+}
+
+// WebhookDeps is decrypted webhook settings.
+type WebhookDeps struct {
+	URL       string
+	Method    string
+	Secret    string
+	Timeout   time.Duration
+	AllowHTTP bool
+}
+
+// FeishuDeps contains a Feishu custom bot webhook and optional signing secret.
+type FeishuDeps struct {
+	URL       string
+	Secret    string
+	Timeout   time.Duration
+	AllowHTTP bool
+}
+
+// WeComDeps contains an Enterprise WeChat group robot webhook.
+type WeComDeps struct {
+	URL       string
+	Timeout   time.Duration
+	AllowHTTP bool
+}

@@ -1,0 +1,14 @@
+---
+description: Keep public docs focused on current lifecycle, capabilities, setup, and stable operational boundaries
+alwaysApply: true
+---
+
+# 对外文档状态规则
+
+README 可以说明当前生命周期、自动化/人工验收模式和稳定运行边界，但不承载临时 CI 结果、阶段 gate、批次关闭状态或一次性证据。
+
+- 当前维护状态：`docs/PROGRESS.md`
+- 稳定生产边界：相关架构、环境与运维文档
+- 历史阶段与运行证据：Git 历史
+
+功能、命令、架构和部署发生变化时仍应同步 README；不要生成新的阶段报告集合。

@@ -1,0 +1,63 @@
+.tm-price-monitoring-page {
+  .tm-page-container__content {
+    gap: 16px;
+  }
+
+  .tm-price-search {
+    width: min(320px, 100%);
+  }
+}
+
+.tm-price-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.tm-price-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.tm-price-compare {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+
+    @media (min-width: 1200px) {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    }
+  }
+}
+
+.tm-price-chart {
+  min-width: 0;
+
+  svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    color: var(--ant-color-text, rgba(0, 0, 0, 0.88));
+  }
+
+  &__legend {
+    margin-top: 8px;
+  }
+}

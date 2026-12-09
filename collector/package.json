@@ -1,0 +1,23 @@
+{
+  "name": "@trademind/collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": ["dist"],
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "collect:test": "tsx src/scripts/collect-test.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "install:browsers": "playwright install chromium",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.9",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0"
+  }
+}
