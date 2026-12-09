@@ -175,7 +175,6 @@ Admin 根路径展示公开产品首页，访客可从首页进入登录页或�
 - 贡献代码或文档前，请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
 - 安全问题请参考 [SECURITY.md](SECURITY.md)。
 - 如果你愿意补充更好的截图、示例数据或文档，也非常欢迎提交 PR。
-- 赞助方式见 [docs/sponsor.md](docs/sponsor.md)。
 
 ## License
 
