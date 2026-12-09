@@ -50,7 +50,7 @@ jobs:
       packages: write
     steps:
       - name: Checkout release commit
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           ref: ${{ env.RELEASE_COMMIT }}
