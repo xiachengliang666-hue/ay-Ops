@@ -19,14 +19,9 @@
 
 <p align="center">
   <a href="#快速开始">快速开始</a> ·
-  <a href="#界面预览">界面预览</a> ·
   <a href="#核心能力">核心能力</a> ·
   <a href="#架构与技术栈">架构与技术栈</a> ·
   <a href="docs/README.md">文档中心</a>
-</p>
-
-<p align="center">
-  <img src="docs/assets/img/readme-hero-zh.png" alt="AY-Ops 产品预览" width="100%" />
 </p>
 
 AY-Ops 是面向跨境卖家、品牌团队与开发者的开源 AI 运营平台，将商品采集、信息整理、内容生成、图片处理、草稿协同、平台刊登、订单与库存协同串成可观测的工作流，并提供可私有化部署、可审计、可二次开发的扩展底座。
@@ -39,37 +34,6 @@ AY-Ops 是面向跨境卖家、品牌团队与开发者的开源 AI 运营平台
 | 多平台协同 | 店铺授权、订单同步、SKU 匹配、库存镜像与商品刊登围绕统一商品资产协同运转。 |
 | 开放与可控 | Provider 架构覆盖 AI、存储、图片、平台和采集器；权限、审计与人工确认守住关键动作。 |
 | 多企业协同 | 共享身份加入多个企业租户，按租户隔离角色、店铺授权和业务上下文；通过平台控制面开通并支持成员邀请、会话切换与租户生命周期管理。 |
-
-## 界面预览
-
-下面的界面预览展示 AY-Ops 的核心工作流：**商品采集 → 商品草稿 → AI 内容优化**。从发现商品开始，到准备好可发布内容，每一步都清晰可追踪。
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/2.png" alt="采集中心" width="100%" />
-      <br />
-      <sub><strong>采集中心</strong>：采集器入口与批量采集</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/3.png" alt="采集任务" width="100%" />
-      <br />
-      <sub><strong>采集任务</strong>：链接提交、状态追踪与草稿关联</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/4.png" alt="采集监控" width="100%" />
-      <br />
-      <sub><strong>采集监控</strong>：Worker、任务与批次状态分布</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/1.png" alt="AI 描述生成" width="100%" />
-      <br />
-      <sub><strong>AI 描述生成</strong>：生成卖点、规格与描述并应用到草稿</sub>
-    </td>
-  </tr>
-</table>
 
 ## 核心能力
 

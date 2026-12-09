@@ -19,14 +19,9 @@
 
 <p align="center">
   <a href="#quick-start">Quick Start</a> ·
-  <a href="#screenshots">Screenshots</a> ·
   <a href="#core-capabilities">Core Capabilities</a> ·
   <a href="#architecture-and-stack">Architecture & Stack</a> ·
   <a href="docs/README.md">Docs</a>
-</p>
-
-<p align="center">
-  <img src="docs/assets/img/readme-hero-en.png" alt="AY-Ops Product Preview" width="100%" />
 </p>
 
 AY-Ops is an open-source AI operations platform for cross-border sellers, brand teams, and developers. It turns product collection, enrichment, content generation, image processing, draft collaboration, platform listing, order sync, and inventory coordination into one observable workflow, with an auditable, self-hosted foundation that can evolve around each team’s operating model.
@@ -39,37 +34,6 @@ AY-Ops is an open-source AI operations platform for cross-border sellers, brand 
 | Multi-platform Operations | Store authorization, order sync, SKU matching, inventory mirrors, and product publishing around a unified product asset. |
 | Open and Controlled | Provider-based architecture for AI, storage, image, platform, and collector integrations, with permissions, audit trails, and human confirmation for critical actions. |
 | Multi-tenant Teams | A shared identity can join multiple business tenants with separate roles, store grants, and request context. Tenant provisioning, invitations, session switching, and lifecycle controls use a separate platform control plane. |
-
-## Screenshots
-
-The screenshots below show AY-Ops's core workflow: **collection → draft → AI content optimization**. Every step from product discovery to publish-ready content stays visible and traceable.
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/2.png" alt="Collection Center" width="100%" />
-      <br />
-      <sub><strong>Collection Center</strong>: collector entry points and batch collection</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/3.png" alt="Collection Tasks" width="100%" />
-      <br />
-      <sub><strong>Collection Tasks</strong>: URL submission, task tracking, and linked drafts</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/4.png" alt="Collection Monitor" width="100%" />
-      <br />
-      <sub><strong>Collection Monitor</strong>: worker, task, and batch status visibility</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/img/1.png" alt="AI Description Generation" width="100%" />
-      <br />
-      <sub><strong>AI Description Generation</strong>: generate highlights, specs, and descriptions for drafts</sub>
-    </td>
-  </tr>
-</table>
 
 ## Core Capabilities
 
